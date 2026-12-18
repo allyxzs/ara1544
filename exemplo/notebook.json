@@ -1,0 +1,60 @@
+{
+  "age": 0,
+  "flag": false,
+  "items": [
+    {
+      "title": "Name-calling in corridor",
+      "category": "verbal",
+      "status": "pending",
+      "weight": 2,
+      "days": 9,
+      "evidence": true,
+      "severity": 3
+    },
+    {
+      "title": "Exclusion from group chat",
+      "category": "online",
+      "status": "progress",
+      "weight": 2,
+      "days": 6,
+      "evidence": true,
+      "severity": 3
+    },
+    {
+      "title": "Name-calling repeated at lunch",
+      "category": "verbal",
+      "status": "urgent",
+      "weight": 3,
+      "days": 1,
+      "evidence": true,
+      "severity": 4
+    },
+    {
+      "title": "Belongings hidden",
+      "category": "physical",
+      "status": "pending",
+      "weight": 3,
+      "days": 4,
+      "evidence": false,
+      "severity": 4
+    },
+    {
+      "title": "Teacher informed in writing",
+      "category": "response",
+      "status": "done",
+      "weight": 3,
+      "days": 0,
+      "evidence": true,
+      "severity": 2
+    },
+    {
+      "title": "Family-school meeting scheduled",
+      "category": "response",
+      "status": "progress",
+      "weight": 2,
+      "days": 2,
+      "evidence": false,
+      "severity": 2
+    }
+  ]
+}
